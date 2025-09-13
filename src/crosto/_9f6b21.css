@@ -1,0 +1,21 @@
+* .daja{
+	border: 0;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+.daja {
+	color: var(--fg);
+	font: 1em/1.5 sans-serif;
+	height: 100vh;
+	display: grid;
+	place-items: top;
+	transition: background-color var(--trans-dur);
+	--hue: 223;
+		--bg: hsl(var(--hue),90%,94.8%);
+		--fg: hsl(var(--hue),90%,5.2%);
+	--trans-dur: 0.3s;
+		font-size: calc(16.02px + (21 - 19) * (100vw - 720px) / (1280 - 220));
+  padding-top: 70%;
+}
